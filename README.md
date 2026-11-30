@@ -31,7 +31,7 @@ An AI-powered web application that analyses resumes and provides feedback to hel
 
 ### AI Integration
 - Ollama
-- Qwen 2.5
+- Qwen 3.8
 
 ### Resume Processing
 - pdf.js-extract
@@ -96,7 +96,7 @@ Do not upload secret keys, passwords, or database credentials to GitHub.
 Install Ollama and download the Qwen 2.5 model:
 
 ```bash
-ollama pull qwen2.5:7b
+ollama pull qwen3.8:7b
 ```
 
 Start the Ollama service.
